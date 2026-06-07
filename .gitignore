@@ -1,0 +1,73 @@
+# Python/Django
+*.py[cod]
+__pycache__/
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.manifest
+*.spec
+*.log
+*.pot
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+.env
+*.env
+db.sqlite3
+media/
+staticfiles/
+.pytest_cache/
+coverage.xml
+htmlcov/
+*.cover
+*.coverage
+.coverage.*
+# Django local settings
+local_settings.py
+
+# Node/React
+node_modules/
+pnpm-lock.yaml
+yarn.lock
+package-lock.json
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+/build/
+/dist/
+
+# Editor/OS
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+.DS_Store
+Thumbs.db
+*.swp
+*.bak
+*.tmp
+*.orig
+
+# Logs
+logs/
+*.log
+
+# Misc
+*.cache
+*.tgz
+*.gz
+*.zip
+*.7z
+
+# Ignore local JetBrains files
+.idea/
+*.iml
